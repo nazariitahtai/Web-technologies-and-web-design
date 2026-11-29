@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація - AutoDrive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="main">
+        <header class="header header-small">
+            <a href="index.html" class="logo">AutoDrive</a>
+            <p>Електронний каталог легкових автомобілів</p>
+        </header>
+
+        <nav class="menu">
+            <ul id="nav">
+                <li><a href="index.html">Головна</a></li>
+                <li>
+                    <a href="catalog.html">Каталог</a>
+                    <ul>
+                        <li><a href="catalog.html">Усі автомобілі</a></li>
+                        <li><a href="sedans.html">Седани</a></li>
+                        <li><a href="hatchbacks.html">Хетчбеки</a></li>
+                        <li><a href="crossovers.html">Кросовери</a></li>
+                        <li><a href="electric.html">Електромобілі</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#about">Про нас</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+                <li class="nav-right"><a href="login.html">Вхід</a></li>
+                <li><a href="register.html">Реєстрація</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <div class="form-box">
+                <h2>Реєстрація</h2>
+                <p class="muted center">Заповніть форму, щоб отримати доступ до каталогу автомобілів.</p>
+
+                <form action="catalog.html">
+                    <div class="field">
+                        <label for="login">Логін *</label>
+                        <input type="text" id="login" name="login" maxlength="30">
+                    </div>
+
+                    <div class="field">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" maxlength="100">
+                    </div>
+
+                    <div class="field">
+                        <label for="full_name">Ім'я та прізвище *</label>
+                        <input type="text" id="full_name" name="full_name" maxlength="100">
+                    </div>
+
+                    <div class="field">
+                        <label for="password">Пароль *</label>
+                        <input type="password" id="password" name="password">
+                    </div>
+
+                    <div class="field">
+                        <label for="password2">Повторіть пароль *</label>
+                        <input type="password" id="password2" name="password2">
+                    </div>
+
+                    <button type="submit" class="btn btn-wide">Зареєструватися</button>
+                    <p class="center">Вже маєте обліковий запис? <a href="login.html">Увійти</a></p>
+                </form>
+            </div>
+        </main>
+
+        <footer class="footer" id="contacts">
+            <p><b>AutoDrive</b> - електронний каталог легкових автомобілів</p>
+            <p>Розробник: Тахтай Н.В., група ІТ-41/1 | Курсова робота, варіант 17</p>
+            <p>Email: nazarii.takhtai@student.sumdu.edu.ua</p>
+            <p>Сумський державний університет, 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

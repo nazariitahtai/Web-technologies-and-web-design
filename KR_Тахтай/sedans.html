@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Седани - AutoDrive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="main">
+        <header class="header header-small">
+            <a href="index.html" class="logo">AutoDrive</a>
+            <p>Електронний каталог легкових автомобілів</p>
+        </header>
+
+        <nav class="menu">
+            <ul id="nav">
+                <li><a href="index.html">Головна</a></li>
+                <li>
+                    <a href="catalog.html">Каталог</a>
+                    <ul>
+                        <li><a href="catalog.html">Усі автомобілі</a></li>
+                        <li><a href="sedans.html">Седани</a></li>
+                        <li><a href="hatchbacks.html">Хетчбеки</a></li>
+                        <li><a href="crossovers.html">Кросовери</a></li>
+                        <li><a href="electric.html">Електромобілі</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#about">Про нас</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+                <li class="nav-right"><a href="login.html">Вхід</a></li>
+                <li><a href="register.html">Реєстрація</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <h2>Седани</h2>
+
+            <div class="catalog">
+                <aside class="sidebar">
+                    <h3>Категорії</h3>
+                    <ul>
+                        <li><a href="catalog.html" class="">Усі автомобілі <span>13</span></a></li>
+                        <li><a href="sedans.html" class="active">Седани <span>4</span></a></li>
+                        <li><a href="hatchbacks.html">Хетчбеки <span>3</span></a></li>
+                        <li><a href="crossovers.html">Кросовери <span>3</span></a></li>
+                        <li><a href="electric.html">Електромобілі <span>3</span></a></li>
+                    </ul>
+                </aside>
+
+                <section class="catalog-main">
+                    <form action="sedans.html" class="filters">
+                        <div class="field field-search">
+                            <label for="q">Пошук за назвою</label>
+                            <input type="search" id="q" name="q" placeholder="Напр.: Camry, Toyota">
+                        </div>
+
+                        <div class="field">
+                            <label for="brand">Виробник</label>
+                            <select id="brand" name="brand">
+                                <option>Усі виробники</option>
+                                <option>Chevrolet</option>
+                                <option>Ford</option>
+                                <option>Honda</option>
+                                <option>Hyundai</option>
+                                <option>Kia</option>
+                                <option>Nissan</option>
+                                <option>Peugeot</option>
+                                <option>Tesla</option>
+                                <option>Toyota</option>
+                                <option>Volkswagen</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="fuel">Пальне</label>
+                            <select id="fuel" name="fuel">
+                                <option>Будь-яке</option>
+                                <option>Бензин</option>
+                                <option>Дизель</option>
+                                <option>Гібрид</option>
+                                <option>Електро</option>
+                            </select>
+                        </div>
+
+                        <div class="field field-price">
+                            <label>Ціна, $</label>
+                            <div class="price-range">
+                                <input type="number" name="price_min" min="0" step="100" placeholder="від">
+                                <input type="number" name="price_max" min="0" step="100" placeholder="до">
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="sort">Сортування</label>
+                            <select id="sort" name="sort">
+                                <option>Спочатку нові</option>
+                                <option>Ціна: від дешевих</option>
+                                <option>Ціна: від дорогих</option>
+                                <option>За назвою (А-Я)</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-buttons">
+                            <button type="submit" class="btn">Знайти</button>
+                            <a href="sedans.html" class="btn btn-light">Скинути</a>
+                        </div>
+                    </form>
+
+                    <p class="found">Знайдено автомобілів: <b>4</b></p>
+
+                    <div class="photorow">
+                        <div class="photo car-card">
+                            <a href="car-elantra.html"><img src="images/cars/elantra.jpg" alt="Hyundai Elantra"></a>
+                            <p>Hyundai Elantra</p>
+                            <div class="car-meta">2024 р. · Бензин · 147 к.с.</div>
+                            <div class="price">24 300 $</div>
+                            <a href="car-elantra.html" class="btn btn-small">Детальніше</a>
+                        </div>
+                        <div class="photo car-card">
+                            <a href="car-camry.html"><img src="images/cars/camry.jpg" alt="Toyota Camry"></a>
+                            <p>Toyota Camry</p>
+                            <div class="car-meta">2023 р. · Бензин · 203 к.с.</div>
+                            <div class="price">34 500 $</div>
+                            <a href="car-camry.html" class="btn btn-small">Детальніше</a>
+                        </div>
+                        <div class="photo car-card">
+                            <a href="car-civic.html"><img src="images/cars/civic.jpg" alt="Honda Civic"></a>
+                            <p>Honda Civic</p>
+                            <div class="car-meta">2021 р. · Бензин · 182 к.с.</div>
+                            <div class="price">22 900 $</div>
+                            <a href="car-civic.html" class="btn btn-small">Детальніше</a>
+                        </div>
+                        <div class="photo car-card">
+                            <a href="car-lanos.html"><img src="images/cars/lanos.jpg" alt="Chevrolet Lanos"></a>
+                            <p>Chevrolet Lanos</p>
+                            <div class="car-meta">2008 р. · Бензин · 86 к.с.</div>
+                            <div class="price">4 200 $</div>
+                            <a href="car-lanos.html" class="btn btn-small">Детальніше</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer" id="contacts">
+            <p><b>AutoDrive</b> - електронний каталог легкових автомобілів</p>
+            <p>Розробник: Тахтай Н.В., група ІТ-41/1 | Курсова робота, варіант 17</p>
+            <p>Email: nazarii.takhtai@student.sumdu.edu.ua</p>
+            <p>Сумський державний університет, 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

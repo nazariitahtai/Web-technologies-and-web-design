@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 30px;
+}
+
+h1 {
+    color: green;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 6px 14px;
+    text-align: center;
+}
+
+th {
+    background: #e6f0e6;
+}
+
+.mark {
+    background: #ffd966;
+}
+
+a {
+    color: #1a5fa0;
+}

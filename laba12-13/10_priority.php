@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Керування порядком виконання операторів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Керування порядком виконання операторів</h1>
+<?php
+$a = 4;
+$b = 2;
+$c = 9;
+
+$d = $a + $b * $c;
+echo $a, "+", $b, "*", $c, "=", $d, "<br>";
+$d = ($a + $b) * $c;
+echo "(", $a, "+", $b, ")", "*", $c, "=", $d, "<br>";
+$d = $a + ($b * $c);
+echo $a, "+", "(", $b, "*", $c, ")", "=", $d, "<br>";
+?>
+</body>
+</html>

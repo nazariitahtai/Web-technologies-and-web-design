@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід - AutoDrive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="main">
+    <header class="header header-small">
+        <a href="index.html" class="logo">AutoDrive</a>
+        <p>Електронний каталог легкових автомобілів</p>
+    </header>
+
+    <nav class="menu">
+        <ul id="nav">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="order.html">Замовлення запчастин</a></li>
+            <li><a href="add_car.html">Додати автомобіль</a></li>
+            <li class="nav-right"><a href="login.html">Вхід</a></li>
+            <li><a href="register.html">Реєстрація</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <div class="form-box">
+            <h2>Вхід</h2>
+            <p class="muted center">Введіть e-mail і пароль, щоб увійти в обліковий запис.</p>
+
+            <form action="login_process.php" method="post" novalidate>
+                <div class="field">
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" maxlength="100">
+                </div>
+
+                <div class="field">
+                    <label for="password">Пароль *</label>
+                    <input type="password" id="password" name="password">
+                </div>
+
+                <button type="submit" class="btn btn-wide">Увійти</button>
+                <p class="center">Немає облікового запису? <a href="register.html">Зареєструватися</a></p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <p><b>AutoDrive</b> - електронний каталог легкових автомобілів</p>
+        <p>Розробник: Тахтай Н.В., група ІТ-41/1 | Курсова робота, варіант 17</p>
+        <p>Email: nazarii.takhtai@student.sumdu.edu.ua</p>
+        <p>Сумський державний університет, 2026</p>
+    </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додати автомобіль - AutoDrive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="main">
+    <header class="header header-small">
+        <a href="index.html" class="logo">AutoDrive</a>
+        <p>Електронний каталог легкових автомобілів</p>
+    </header>
+
+    <nav class="menu">
+        <ul id="nav">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="order.html">Замовлення запчастин</a></li>
+            <li><a href="add_car.html">Додати автомобіль</a></li>
+            <li class="nav-right"><a href="login.html">Вхід</a></li>
+            <li><a href="register.html">Реєстрація</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <div class="form-box">
+            <h2>Додавання автомобіля</h2>
+            <p class="muted center">Заповніть дані автомобіля, який потрібно додати в каталог.</p>
+
+            <form action="add_car_process.php" method="post" novalidate>
+                <div class="field">
+                    <label for="brand">Виробник *</label>
+                    <input type="text" id="brand" name="brand" maxlength="50">
+                </div>
+
+                <div class="field">
+                    <label for="model">Модель *</label>
+                    <input type="text" id="model" name="model" maxlength="50">
+                </div>
+
+                <div class="field">
+                    <label for="category">Категорія</label>
+                    <select id="category" name="category">
+                        <option>Седан</option>
+                        <option>Хетчбек</option>
+                        <option>Кросовер</option>
+                        <option>Електромобіль</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="year">Рік випуску *</label>
+                    <input type="text" id="year" name="year" maxlength="4">
+                </div>
+
+                <div class="field">
+                    <label for="price">Ціна, $ *</label>
+                    <input type="text" id="price" name="price" maxlength="10">
+                </div>
+
+                <div class="field">
+                    <label for="fuel">Тип пального</label>
+                    <select id="fuel" name="fuel">
+                        <option>Бензин</option>
+                        <option>Дизель</option>
+                        <option>Гібрид</option>
+                        <option>Електро</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="description">Опис</label>
+                    <textarea id="description" name="description" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-wide">Додати автомобіль</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <p><b>AutoDrive</b> - електронний каталог легкових автомобілів</p>
+        <p>Розробник: Тахтай Н.В., група ІТ-41/1 | Курсова робота, варіант 17</p>
+        <p>Email: nazarii.takhtai@student.sumdu.edu.ua</p>
+        <p>Сумський державний університет, 2026</p>
+    </footer>
+</div>
+</body>
+</html>
